@@ -61,7 +61,8 @@
 
 - [中国移动 Quantumult X 远程重写引用订阅](cmcc_cookie.conf)（在 QX 规则资源直接添加链接，自动包含 MITM 与抓取重写）
 - [中国移动 Quantumult X 获取凭据重写脚本](cmcc_cookie.js)（用于 QX 自动抓取移动登录信封，自动同步至小组件）
-- [收起来（重写会员与账号信息）](shouqilai.js)（Loon / Quantumult X / Surge 响应重写脚本：把收起来 App 账号昵称改为 Lee、头像改为官方 Logo，并开启会员状态）
+- [收起来 Quantumult X 远程重写引用订阅](shouqilai.conf)（在 QX 规则资源直接添加链接，自动包含 MITM 与响应重写）
+- [收起来（重写会员与账号信息）](shouqilai.js)（响应重写脚本：把收起来 App 账号昵称改为 Lee、头像改为官方 Logo，并开启会员状态）
 - [安装 Scripting App (App Store)](https://apps.apple.com/app/apple-store/id6479691128)
 - [Scripting 官方网站](https://www.scripting.fun/index.html)
 - [提交问题与建议 (Issues)](https://github.com/SylvanRoe/Scripting/issues)
