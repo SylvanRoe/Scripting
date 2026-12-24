@@ -32,8 +32,8 @@
 
 | 项目 | 用途 | 文档 |
 | :--- | :--- | :--- |
-| [DashBoard-Kit](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fgithub.com%2FSylvanRoe%2FScripting%2Fraw%2Frefs%2Fheads%2Fmain%2FDashBoard-Kit%2FDashBoard-Kit.scripting%22%5D) | 多组件看板聚合套件：统一后台配置管理，支持通过小组件参数自由切换 中国移动、中国联通、Loon、Quantumult X、Media Nexus、DeepSeek、WorkBuddy、Codex、Antigravity、CPAMP、qBittorrent、今日油价、节点检测等多套精美卡片。 | [查看说明](DashBoard-Kit/) |
-| [今日油价](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fgithub.com%2FSylvanRoe%2FScripting%2Fraw%2Frefs%2Fheads%2Fmain%2F%E4%BB%8A%E6%97%A5%E6%B2%B9%E4%BB%B7%2F%E4%BB%8A%E6%97%A5%E6%B2%B9%E4%BB%B7.scripting%22%5D) | 全国各省市汽柴油价格实时监控与调价窗口预测桌面小组件，提供多套现代视觉风格，支持系统定位与自定义省份。 | [查看说明](今日油价/) |
+| [DashBoard-Kit](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fgithub.com%2FSylvanRoe%2FScripting%2Fraw%2Frefs%2Fheads%2Fmain%2FDashBoard-Kit%2Fdashboard-kit.scripting%22%5D) | 多组件看板聚合套件：统一后台配置管理，支持通过小组件参数自由切换 中国移动、中国联通、Loon、Quantumult X、Media Nexus、DeepSeek、WorkBuddy、Codex、Antigravity、CPAMP、qBittorrent、今日油价、节点检测等多套精美卡片。 | [查看说明](DashBoard-Kit/) |
+| [今日油价](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fgithub.com%2FSylvanRoe%2FScripting%2Fraw%2Frefs%2Fheads%2Fmain%2F%E4%BB%8A%E6%97%A5%E6%B2%B9%E4%BB%B7%2Ffuel-price.scripting%22%5D) | 全国各省市汽柴油价格实时监控与调价窗口预测桌面小组件，提供多套现代视觉风格，支持系统定位与自定义省份。 | [查看说明](今日油价/) |
 
 ## 全部项目
 
@@ -41,19 +41,19 @@
 
 | 项目 | 版本 | 描述 | 来源 / 维护 |
 | :--- | :--- | :--- | :--- |
-| [DashBoard-Kit](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fgithub.com%2FSylvanRoe%2FScripting%2Fraw%2Frefs%2Fheads%2Fmain%2FDashBoard-Kit%2FDashBoard-Kit.scripting%22%5D) | `v1.5.0` | 多组件看板聚合套件（统一后台配置管理，支持小组件参数自由切换 中国移动、中国联通、Loon、Quantumult X、Media Nexus、DeepSeek、WorkBuddy、Codex、Antigravity、CPAMP、Magpie 今日用量、qBittorrent、今日油价、节点检测等多套精美卡片；移动与联通话费卡对齐 Antigravity 双行进度条布局并展示可用积分与已用流量指标；Magpie 今日用量看板展示总 Token、缓存命中率、请求数、成功率、费用和供应商数量，不内置任何凭据）。 | 原创 · [目录](DashBoard-Kit/) |
-| [SGCC](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fgithub.com%2FSylvanRoe%2FScripting%2Fraw%2Frefs%2Fheads%2Fmain%2FSGCC%2FSGCC.scripting%22%5D) | `v1.0.2` (停止维护) | 国家电网电量中号小组件（展示年度/月度用电量与电费、阶梯进度、近日用电柱状图）。**本项目已停止维护**，后续增强与更新维护由 [@jpcnmm](https://github.com/jpcnmm2/Scripting/tree/master/SGCC_Mod) 接手。 | 移植自 @脑瓜 · 现维护 [@jpcnmm](https://github.com/jpcnmm2/Scripting/tree/master/SGCC_Mod) · [目录](SGCC/) |
+| [DashBoard-Kit](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fgithub.com%2FSylvanRoe%2FScripting%2Fraw%2Frefs%2Fheads%2Fmain%2FDashBoard-Kit%2Fdashboard-kit.scripting%22%5D) | `v1.5.0` | 多组件看板聚合套件（统一后台配置管理，支持小组件参数自由切换 中国移动、中国联通、Loon、Quantumult X、Media Nexus、DeepSeek、WorkBuddy、Codex、Antigravity、CPAMP、Magpie 今日用量、qBittorrent、今日油价、节点检测等多套精美卡片；移动与联通话费卡对齐 Antigravity 双行进度条布局并展示可用积分与已用流量指标；Magpie 今日用量看板展示总 Token、缓存命中率、请求数、成功率、费用和供应商数量，不内置任何凭据）。 | 原创 · [目录](DashBoard-Kit/) |
+| [SGCC](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fgithub.com%2FSylvanRoe%2FScripting%2Fraw%2Frefs%2Fheads%2Fmain%2FSGCC%2Fsgcc.scripting%22%5D) | `v1.0.2` (停止维护) | 国家电网电量中号小组件（展示年度/月度用电量与电费、阶梯进度、近日用电柱状图）。**本项目已停止维护**，后续增强与更新维护由 [@jpcnmm](https://github.com/jpcnmm2/Scripting/tree/master/SGCC_Mod) 接手。 | 移植自 @脑瓜 · 现维护 [@jpcnmm](https://github.com/jpcnmm2/Scripting/tree/master/SGCC_Mod) · [目录](SGCC/) |
 
 ### 日常与生活 Widget
 
 | 项目 | 版本 | 描述 | 来源 / 维护 |
 | :--- | :--- | :--- | :--- |
-| [今日油价](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fgithub.com%2FSylvanRoe%2FScripting%2Fraw%2Frefs%2Fheads%2Fmain%2F%E4%BB%8A%E6%97%A5%E6%B2%B9%E4%BB%B7%2F%E4%BB%8A%E6%97%A5%E6%B2%B9%E4%BB%B7.scripting%22%5D) | `v1.5.0` | 实时全国各省市汽柴油价格监控与调价预测桌面小组件，提供通报通知胶囊、极简仪表盘等多套风格，支持系统定位与自定义省份。 | 原创 · [目录](今日油价/) |
-| [喝水记录](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fgithub.com%2FSylvanRoe%2FScripting%2Fraw%2Frefs%2Fheads%2Fmain%2F%E5%96%9D%E6%B0%B4%E8%AE%B0%E5%BD%95%2F%E5%96%9D%E6%B0%B4%E8%AE%B0%E5%BD%95.scripting%22%5D) | `v2.0.0` | 轻量饮水 / 饮品记录工具，配套可交互桌面小组件（`systemSmall` / `systemMedium` / `systemLarge`），支持将「水」记录一键同步到 Apple 健康，桌面快捷按钮直接打卡。 | 原创 · [目录](喝水记录/) |
+| [今日油价](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fgithub.com%2FSylvanRoe%2FScripting%2Fraw%2Frefs%2Fheads%2Fmain%2F%E4%BB%8A%E6%97%A5%E6%B2%B9%E4%BB%B7%2Ffuel-price.scripting%22%5D) | `v1.5.0` | 实时全国各省市汽柴油价格监控与调价预测桌面小组件，提供通报通知胶囊、极简仪表盘等多套风格，支持系统定位与自定义省份。 | 原创 · [目录](今日油价/) |
+| [喝水记录](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fgithub.com%2FSylvanRoe%2FScripting%2Fraw%2Frefs%2Fheads%2Fmain%2F%E5%96%9D%E6%B0%B4%E8%AE%B0%E5%BD%95%2Fwater-tracker.scripting%22%5D) | `v2.0.0` | 轻量饮水 / 饮品记录工具，配套可交互桌面小组件（`systemSmall` / `systemMedium` / `systemLarge`），支持将「水」记录一键同步到 Apple 健康，桌面快捷按钮直接打卡。 | 原创 · [目录](喝水记录/) |
 
 ## 组织约定与使用说明
 
-- **独立目录结构**：每个子目录对应一个独立脚本项目，`script.json` 为项目入口描述，`entry` 指向 `index.tsx`（设置页 / 主入口），同目录下提供打包好的 `<项目名>.scripting` 供一键导入。
+- **独立目录结构**：每个子目录对应一个独立脚本项目，`script.json` 为项目入口描述，`entry` 指向 `index.tsx`（设置页 / 主入口），同目录下提供打包好的 `<slug>.scripting` 供一键导入；根 `scripting-repo.json` 维护稳定 slug 映射，`.github/workflows/package.yml` 在每次 push 到 `main` 时校验清单与安装包。
 - **配置与依赖**：部分组件需要配置 API Key、账号凭据、代理重写或授予系统权限（如定位、Apple 健康），具体步骤请查阅各自子目录内的 `README.md`。
 - **署名与维护**：各子目录内均完整保留原作者署名信息；本仓库整理、移植与原创维护为 **SylvanRoe**（Telegram: [@Air_QT](https://t.me/Air_QT)）。
 
