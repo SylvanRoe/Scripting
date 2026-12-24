@@ -5,6 +5,11 @@
   "icon": "fuelpump.fill",
   "color": "rgba(239, 68, 68, 1)",
   "entry": "index.tsx",
+  "author": {
+    "name": "SylvanRoe",
+    "github": "SylvanRoe",
+    "url": "https://github.com/SylvanRoe/Scripting"
+  },
   "runInApp": false,
   "localizedNames": {
     "zh": "今日油价",
