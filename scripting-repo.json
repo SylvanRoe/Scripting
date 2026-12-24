@@ -1,1 +1,25 @@
-{"schemaVersion":1,"scripts":[]}
+{
+  "schemaVersion": 1,
+  "scripts": [
+    {
+      "slug": "dashboard-kit",
+      "path": "DashBoard-Kit",
+      "tags": ["widget", "dashboard", "monitoring"]
+    },
+    {
+      "slug": "fuel-price",
+      "path": "今日油价",
+      "tags": ["widget", "fuel", "lifestyle"]
+    },
+    {
+      "slug": "water-tracker",
+      "path": "喝水记录",
+      "tags": ["widget", "health", "tracker"]
+    },
+    {
+      "slug": "sgcc",
+      "path": "SGCC",
+      "tags": ["widget", "utility", "electricity"]
+    }
+  ]
+}
