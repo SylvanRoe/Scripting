@@ -3,5 +3,19 @@
   "icon": "drop.fill",
   "color": "rgba(59, 130, 246, 1)",
   "version": "2.0.0",
+  "entry": "index.tsx",
+  "author": {
+    "name": "SylvanRoe",
+    "github": "SylvanRoe",
+    "url": "https://github.com/SylvanRoe/Scripting"
+  },
+  "localizedNames": {
+    "zh": "喝水记录",
+    "en": "Water Tracker"
+  },
+  "localizedDescriptions": {
+    "zh": "轻量饮水 / 饮品记录工具，配套可交互桌面小组件，支持将「水」记录一键同步到 Apple 健康，桌面快捷按钮直接打卡。",
+    "en": "Lightweight drink tracker with an interactive home screen widget and Apple Health sync."
+  },
   "description": "记录饮水和饮品摄入量，支持交互小组件与前台饮水健康同步"
 }
