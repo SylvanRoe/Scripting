@@ -11,28 +11,14 @@
   "permissions" : null,
   "iconImage" : "",
   "localizedDescriptions" : {
-    "ru" : "",
-    "pt" : "",
-    "de" : "",
-    "en" : "",
-    "ja" : "",
-    "es" : "",
-    "fr" : "",
-    "it" : "",
-    "zh" : ""
+    "en" : "National grid electricity widget showing annual/monthly usage and charges, tier progress, and recent daily consumption.",
+    "zh" : "国家电网电量中号小组件，展示年度/月度用电量与电费、阶梯进度、近日用电柱状图。"
   },
   "intentInputTypes" : [
 
   ],
   "localizedNames" : {
-    "es" : "",
-    "ru" : "",
-    "fr" : "",
-    "de" : "",
-    "pt" : "",
-    "it" : "",
-    "ja" : "",
-    "en" : "",
+    "en" : "SGCC",
     "zh" : "国家电网"
   },
   "icon" : "bolt.fill",
