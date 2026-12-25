@@ -1,0 +1,99 @@
+name: Package Scripting Scripts
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: scripting-packages
+  cancel-in-progress: false
+
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate manifest and script.json metadata
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+
+          root = Path.cwd()
+          manifest = json.loads((root / 'scripting-repo.json').read_text(encoding='utf-8'))
+          assert manifest.get('schemaVersion') == 1, 'schemaVersion must be 1'
+          entries = manifest.get('scripts')
+          assert isinstance(entries, list) and entries, 'scripts must be a non-empty array'
+
+          slug_re = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
+          semver_re = re.compile(r'\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?')
+          tags_re = re.compile(r'[a-z0-9-]{1,24}')
+          seen_slugs, seen_paths = set(), set()
+
+          for e in entries:
+              slug = e.get('slug')
+              assert isinstance(slug, str) and slug_re.fullmatch(slug) and 2 <= len(slug) <= 48, f'bad slug: {slug}'
+              assert slug not in seen_slugs, f'duplicate slug: {slug}'
+              seen_slugs.add(slug)
+
+              rel = e.get('path')
+              assert isinstance(rel, str) and rel and not rel.startswith('/') and '..' not in rel.split('/'), f'bad path: {rel}'
+              assert rel.casefold() not in seen_paths, f'duplicate path: {rel}'
+              seen_paths.add(rel.casefold())
+
+              tags = e.get('tags', [])
+              assert isinstance(tags, list) and len(tags) <= 8 and all(isinstance(t, str) and tags_re.fullmatch(t) for t in tags), f'bad tags: {tags}'
+
+              project = root / rel
+              meta = json.loads((project / 'script.json').read_text(encoding='utf-8'))
+              for field in ('name', 'icon', 'color'):
+                  assert isinstance(meta.get(field), str) and meta[field].strip(), f'{rel}: missing {field}'
+              assert isinstance(meta.get('version'), str) and semver_re.fullmatch(meta['version']), f'{rel}: invalid version'
+              entry = meta.get('entry') or 'index.tsx'
+              assert (project / entry).is_file(), f'{rel}: missing entry {entry}'
+
+          print(f'Validated {len(entries)} script entries')
+          PY
+
+      - name: Verify .scripting packages match sources
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from zipfile import ZipFile
+
+          root = Path.cwd()
+          entries = json.loads((root / 'scripting-repo.json').read_text(encoding='utf-8'))['scripts']
+
+          for e in entries:
+              project = root / e['path']
+              archive = project / f"{e['slug']}.scripting"
+              assert archive.is_file(), f'missing package: {archive}'
+
+              files = {}
+              for path in sorted(project.rglob('*')):
+                  name = path.relative_to(project).as_posix()
+                  if path.is_dir() or path.is_symlink():
+                      continue
+                  if name.startswith('.') or name.endswith('.scripting'):
+                      continue
+                  assert not path.read_bytes().startswith(b'version https://git-lfs.github.com/spec/v1\n'), f'LFS pointer: {path}'
+                  files[name] = path.read_bytes()
+
+              with ZipFile(archive) as z:
+                  assert z.namelist() == list(files), f'{archive}: archive entries differ from source'
+                  for name, data in files.items():
+                      assert z.read(name) == data, f'{archive}: content mismatch for {name}'
+
+              meta = json.loads(files['script.json'])
+              assert (meta.get('entry') or 'index.tsx') in files, f'{archive}: entry missing'
+              print(f'OK {archive.relative_to(root)} ({archive.stat().st_size} bytes, {len(files)} files)')
+
+          print('All packages verified')
+          PY

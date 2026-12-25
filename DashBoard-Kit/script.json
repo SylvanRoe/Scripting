@@ -19,7 +19,7 @@
   "remoteResource": {
     "autoUpdateInterval": 3600,
     "hash": "93fb66659e6fa4e6da6acb3853befa06",
-    "url": "https://github.com/SylvanRoe/Scripting/raw/refs/heads/main/DashBoard-Kit/DashBoard-Kit.scripting"
+    "url": "https://github.com/SylvanRoe/Scripting/raw/refs/heads/main/DashBoard-Kit/dashboard-kit.scripting"
   },
   "version": "1.5.0",
   "entry": "index.tsx",
